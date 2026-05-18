@@ -1,0 +1,70 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# ML Model files (uncomment below if files are too large for GitHub)
+# *.joblib
+# *.pkl
+# *.h5
+
+# Dataset
+data/
+
+# Temporary audio file created during prediction
+temp_audio.wav
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# HuggingFace cache
+.cache/
+huggingface/
+*.bin
+*.pt
+*.ckpt
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# SQLite
+*.sqlite3
+
+# Docker
+*.tar
+
+# Temporary
+tmp/
+temp/
+
+# Feature Extraction (not needed for deployment)
+Features Extracion/
